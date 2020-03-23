@@ -1,4 +1,4 @@
-Welcome to the csaf wiki!
+# Welcome to the csaf wiki!
 
 
 ## JSON CSAF schema
