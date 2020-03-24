@@ -1,7 +1,4 @@
-# Welcome to the csaf wiki!
 
-## JSON CSAF schema
-{
   "title": "CSAF",
   "type": "object",
   "properties": {
@@ -30,6 +27,15 @@
           "type": "string"
         },
         "device_IP": {
+          "type": "string"
+        },
+        "policy": {
+          "type": "string"
+        },
+        "rule": {
+          "type": "string"
+        },
+        "action": {
           "type": "string"
         },
       },
@@ -123,66 +129,69 @@
           "type": "string"
         },
         "associated_events": {
-          "type": "object",
-          "properties": {
-            "time": {
-              "type": "string"
-            },
-            "name": {
-              "type": "string"
-            },
-            "target": {
-              "type": "array",
-              "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "time": {
                 "type": "string"
               },
-            },
-            "artifacts": {
-              "type": "object",
-              "properties": {
-                "username": {
-                  "type": "string"
-                },
-                "src_IP": {
-                  "type": "string"
-               },
-                "src_port": {
-                  "type": "string"
-                },
-                "dst_IP": {
-                  "type": "string"
-                },
-                "dst_port": {
-                  "type": "string"
-                },
-                "domain": {
-                  "type": "string"
-                },
-                "url": {
-                  "type": "string"
-                },
-                "hash": {
-                  "type": "string"
-                },
-                "process": {
-                  "type": "string"
-                },
-                "filename": {
-                  "type": "string"
-                },
-                "registry_key": {
-                  "type": "string"
-                },
-                "sender": {
+              "name": {
+                "type": "string"
+              },
+              "target": {
+                "type": "array",
+                "items": {
                   "type": "string"
                 },
               },
-            }
-            "count": {
-              "type": "number"
-            },
-            "rawData": {
-              "type": "string"
+              "artifacts": {
+                "type": "object",
+                "properties": {
+                  "username": {
+                    "type": "string"
+                  },
+                  "src_IP": {
+                    "type": "string"
+                 },
+                  "src_port": {
+                    "type": "string"
+                  },
+                  "dst_IP": {
+                    "type": "string"
+                  },
+                  "dst_port": {
+                    "type": "string"
+                  },
+                  "domain": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string"
+                  },
+                  "hash": {
+                    "type": "string"
+                  },
+                  "process": {
+                    "type": "string"
+                  },
+                  "filename": {
+                    "type": "string"
+                  },
+                  "registry_key": {
+                    "type": "string"
+                  },
+                  "sender": {
+                    "type": "string"
+                  },
+                },
+              },
+              "count": {
+                "type": "number"
+              },
+              "rawData": {
+                "type": "string"
+              }
             }
           }
         }
